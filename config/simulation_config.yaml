@@ -1,0 +1,33 @@
+# Simulation Configuration
+
+simulation:
+  n_blocks: 1000
+  block_size: 50
+  pool_reserves:
+    x: 1000000
+    y: 2000000
+  fee: 0.003
+
+trade_generation:
+  mean_amount: 1000
+  std_amount: 500
+  buy_sell_ratio: 0.5
+
+mev:
+  detection_threshold: 0.01
+  sandwich_window: 3
+
+algorithms:
+  clvr:
+    enabled: true
+  vhgsr:
+    enabled: true
+  optimal:
+    enabled: false  # Too slow for large blocks
+  random:
+    enabled: true
+
+output:
+  save_results: true
+  results_dir: "data/results"
+  plot_graphs: true
